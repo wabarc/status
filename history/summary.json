@@ -61,7 +61,7 @@
     "time": 976,
     "timeDay": 558,
     "timeWeek": 404,
-    "timeMonth": 418,
+    "timeMonth": 416,
     "timeYear": 1015,
     "dailyMinutesDown": {
       "2025-12-23": 135,
@@ -103,7 +103,7 @@
     "time": 385,
     "timeDay": 315,
     "timeWeek": 369,
-    "timeMonth": 372,
+    "timeMonth": 370,
     "timeYear": 382,
     "dailyMinutesDown": {}
   },
@@ -121,7 +121,7 @@
     "time": 403,
     "timeDay": 523,
     "timeWeek": 365,
-    "timeMonth": 344,
+    "timeMonth": 343,
     "timeYear": 391,
     "dailyMinutesDown": {
       "2026-01-29": 45
@@ -134,14 +134,14 @@
     "slug": "packages-repository",
     "status": "down",
     "uptime": "98.08%",
-    "uptimeDay": "46.64%",
-    "uptimeWeek": "70.74%",
-    "uptimeMonth": "71.69%",
-    "uptimeYear": "91.72%",
+    "uptimeDay": "46.36%",
+    "uptimeWeek": "69.56%",
+    "uptimeMonth": "71.60%",
+    "uptimeYear": "91.70%",
     "time": 1664,
-    "timeDay": 363,
+    "timeDay": 376,
     "timeWeek": 499,
-    "timeMonth": 680,
+    "timeMonth": 679,
     "timeYear": 1712,
     "dailyMinutesDown": {
       "2026-08-24": 190,
@@ -230,7 +230,7 @@
       "2026-12-16": 456,
       "2026-12-17": 288,
       "2026-12-18": 883,
-      "2026-12-19": 0
+      "2026-12-19": 119
     }
   }
 ]
