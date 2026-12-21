@@ -61,7 +61,7 @@
     "time": 975,
     "timeDay": 273,
     "timeWeek": 360,
-    "timeMonth": 419,
+    "timeMonth": 424,
     "timeYear": 1016,
     "dailyMinutesDown": {
       "2025-12-23": 135,
@@ -103,7 +103,7 @@
     "time": 384,
     "timeDay": 188,
     "timeWeek": 329,
-    "timeMonth": 369,
+    "timeMonth": 372,
     "timeYear": 382,
     "dailyMinutesDown": {}
   },
@@ -133,15 +133,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/repo.wabarc.eu.org.ico",
     "slug": "packages-repository",
     "status": "down",
-    "uptime": "98.03%",
-    "uptimeDay": "47.92%",
-    "uptimeWeek": "62.97%",
-    "uptimeMonth": "69.79%",
-    "uptimeYear": "91.49%",
+    "uptime": "98.02%",
+    "uptimeDay": "35.31%",
+    "uptimeWeek": "61.17%",
+    "uptimeMonth": "69.64%",
+    "uptimeYear": "91.46%",
     "time": 1678,
     "timeDay": 237,
     "timeWeek": 414,
-    "timeMonth": 636,
+    "timeMonth": 635,
     "timeYear": 1726,
     "dailyMinutesDown": {
       "2026-08-25": 21,
@@ -231,7 +231,7 @@
       "2026-12-18": 883,
       "2026-12-19": 743,
       "2026-12-20": 741,
-      "2026-12-21": 107
+      "2026-12-21": 289
     }
   }
 ]
