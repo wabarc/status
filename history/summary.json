@@ -50,7 +50,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/initium.eu.org.ico",
     "slug": "wayback-archiver-mirror",
     "status": "up",
-    "uptime": "93.65%",
+    "uptime": "93.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -126,17 +126,17 @@
     "url": "https://repo.wabarc.eu.org/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.wabarc.eu.org.ico",
     "slug": "packages-repository",
-    "status": "down",
-    "uptime": "97.90%",
-    "uptimeDay": "67.50%",
-    "uptimeWeek": "55.67%",
-    "uptimeMonth": "67.22%",
-    "uptimeYear": "90.91%",
+    "status": "up",
+    "uptime": "97.89%",
+    "uptimeDay": "64.37%",
+    "uptimeWeek": "52.35%",
+    "uptimeMonth": "66.44%",
+    "uptimeYear": "90.84%",
     "time": 1712,
-    "timeDay": 263,
-    "timeWeek": 378,
-    "timeMonth": 618,
-    "timeYear": 1811,
+    "timeDay": 195,
+    "timeWeek": 379,
+    "timeMonth": 611,
+    "timeYear": 1810,
     "dailyMinutesDown": {
       "2026-09-02": 168,
       "2026-09-01": 106,
@@ -227,7 +227,7 @@
       "2026-12-26": 807,
       "2026-12-27": 616,
       "2026-12-28": 524,
-      "2026-12-29": 135
+      "2026-12-29": 513
     }
   }
 ]
