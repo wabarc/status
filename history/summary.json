@@ -126,17 +126,17 @@
     "url": "https://repo.wabarc.eu.org/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.wabarc.eu.org.ico",
     "slug": "packages-repository",
-    "status": "down",
-    "uptime": "97.87%",
-    "uptimeDay": "32.15%",
-    "uptimeWeek": "52.35%",
-    "uptimeMonth": "66.08%",
-    "uptimeYear": "90.76%",
-    "time": 1711,
-    "timeDay": 116,
-    "timeWeek": 351,
-    "timeMonth": 534,
-    "timeYear": 1818,
+    "status": "up",
+    "uptime": "97.86%",
+    "uptimeDay": "32.17%",
+    "uptimeWeek": "52.36%",
+    "uptimeMonth": "65.68%",
+    "uptimeYear": "90.72%",
+    "time": 1712,
+    "timeDay": 191,
+    "timeWeek": 354,
+    "timeMonth": 532,
+    "timeYear": 1817,
     "dailyMinutesDown": {
       "2026-09-02": 150,
       "2026-09-03": 279,
@@ -227,7 +227,7 @@
       "2026-12-27": 616,
       "2026-12-28": 524,
       "2026-12-29": 717,
-      "2026-12-30": 340
+      "2026-12-30": 518
     }
   }
 ]
