@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.17%",
     "time": 768,
-    "timeDay": 596,
-    "timeWeek": 374,
-    "timeMonth": 414,
+    "timeDay": 566,
+    "timeWeek": 410,
+    "timeMonth": 425,
     "timeYear": 717,
     "dailyMinutesDown": {
       "2026-01-16": 17,
@@ -56,10 +56,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.22%",
     "time": 970,
-    "timeDay": 357,
-    "timeWeek": 335,
-    "timeMonth": 380,
-    "timeYear": 1005,
+    "timeDay": 347,
+    "timeWeek": 344,
+    "timeMonth": 383,
+    "timeYear": 1003,
     "dailyMinutesDown": {
       "2026-01-16": 15,
       "2026-01-17": 39,
@@ -94,11 +94,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 384,
-    "timeDay": 446,
-    "timeWeek": 305,
-    "timeMonth": 333,
-    "timeYear": 380,
+    "time": 385,
+    "timeDay": 250,
+    "timeWeek": 303,
+    "timeMonth": 335,
+    "timeYear": 379,
     "dailyMinutesDown": {}
   },
   {
@@ -113,9 +113,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 403,
-    "timeDay": 574,
-    "timeWeek": 360,
-    "timeMonth": 336,
+    "timeDay": 484,
+    "timeWeek": 388,
+    "timeMonth": 345,
     "timeYear": 377,
     "dailyMinutesDown": {
       "2026-01-29": 45
@@ -127,16 +127,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/repo.wabarc.eu.org.ico",
     "slug": "packages-repository",
     "status": "down",
-    "uptime": "97.87%",
+    "uptime": "97.86%",
     "uptimeDay": "76.31%",
-    "uptimeWeek": "54.30%",
-    "uptimeMonth": "65.68%",
-    "uptimeYear": "90.75%",
+    "uptimeWeek": "53.87%",
+    "uptimeMonth": "65.30%",
+    "uptimeYear": "90.72%",
     "time": 1718,
-    "timeDay": 3578,
-    "timeWeek": 746,
-    "timeMonth": 725,
-    "timeYear": 1826,
+    "timeDay": 3612,
+    "timeWeek": 760,
+    "timeMonth": 649,
+    "timeYear": 1825,
     "dailyMinutesDown": {
       "2026-09-03": 279,
       "2026-09-04": 399,
@@ -227,7 +227,7 @@
       "2026-12-28": 524,
       "2026-12-29": 717,
       "2026-12-30": 518,
-      "2026-12-31": 0
+      "2026-12-31": 166
     }
   }
 ]
