@@ -1,7 +1,7 @@
 url: https://repo.wabarc.eu.org/
-status: up
-code: 200
-responseTime: 477
-lastUpdated: 2026-12-31T10:25:30.659Z
+status: down
+code: 429
+responseTime: 15
+lastUpdated: 2026-12-31T23:26:44.454Z
 startTime: 2022-08-28T14:30:18.000Z
 generator: Upptime <https://github.com/upptime/upptime>
