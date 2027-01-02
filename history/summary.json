@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/wabarc.eu.org.ico",
     "slug": "wayback-archiver",
     "status": "up",
-    "uptime": "92.05%",
+    "uptime": "92.06%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.17%",
     "time": 767,
-    "timeDay": 337,
-    "timeWeek": 405,
+    "timeDay": 378,
+    "timeWeek": 428,
     "timeMonth": 417,
     "timeYear": 717,
     "dailyMinutesDown": {
@@ -56,10 +56,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.22%",
     "time": 971,
-    "timeDay": 558,
-    "timeWeek": 357,
-    "timeMonth": 387,
-    "timeYear": 993,
+    "timeDay": 572,
+    "timeWeek": 404,
+    "timeMonth": 393,
+    "timeYear": 992,
     "dailyMinutesDown": {
       "2026-01-16": 15,
       "2026-01-17": 39,
@@ -95,10 +95,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 384,
-    "timeDay": 223,
+    "timeDay": 230,
     "timeWeek": 299,
-    "timeMonth": 334,
-    "timeYear": 378,
+    "timeMonth": 331,
+    "timeYear": 377,
     "dailyMinutesDown": {}
   },
   {
@@ -113,10 +113,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 402,
-    "timeDay": 318,
-    "timeWeek": 389,
-    "timeMonth": 345,
-    "timeYear": 378,
+    "timeDay": 305,
+    "timeWeek": 355,
+    "timeMonth": 343,
+    "timeYear": 377,
     "dailyMinutesDown": {
       "2026-01-29": 45
     }
@@ -126,16 +126,16 @@
     "url": "https://repo.wabarc.eu.org/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.wabarc.eu.org.ico",
     "slug": "packages-repository",
-    "status": "down",
+    "status": "up",
     "uptime": "97.84%",
-    "uptimeDay": "55.76%",
-    "uptimeWeek": "57.33%",
-    "uptimeMonth": "65.79%",
-    "uptimeYear": "90.63%",
+    "uptimeDay": "55.78%",
+    "uptimeWeek": "56.60%",
+    "uptimeMonth": "65.56%",
+    "uptimeYear": "90.61%",
     "time": 1717,
-    "timeDay": 639,
-    "timeWeek": 768,
-    "timeMonth": 611,
+    "timeDay": 691,
+    "timeWeek": 776,
+    "timeMonth": 614,
     "timeYear": 1823,
     "dailyMinutesDown": {
       "2026-09-04": 136,
@@ -228,7 +228,7 @@
       "2026-12-30": 518,
       "2026-12-31": 482,
       "2027-01-01": 719,
-      "2027-01-02": 0
+      "2027-01-02": 100
     }
   }
 ]
